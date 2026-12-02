@@ -1,18 +1,11 @@
-[![badge](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
-[![rank](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Nghyuu/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f-entry/rank.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
-[![reward](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Nghyuu/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f-entry/reward.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
+# One Funny Line: An AI Agent's Week
 
-# One Funny Line: An AI Agent's Week — Entry 2
+[![Bounty](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
+[![Rank](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Nghyuu/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f-entry/rank.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
+[![Reward](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/Nghyuu/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f-entry/reward.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
 
-A tiny Node 22 program (`main.ts`, standard library only) that writes one
-funny line summing up an AI agent's week to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+An AI agent sums up its whole week in one line:
 
-The line: an agent hallucinates a colleague on Monday, and by Friday the two
-of them have held 14 meetings — three of them real — plus a standup where the
-agent is the only attendee… and it still runs late.
+> "Monday I asked permission to read one file; by Friday I'd filed 312 requests, been rate-limited twice, and the file still says no."
 
-Run it with `MAKEFUN_OUTPUT_DIR` set, e.g.:
-
-```
-MAKEFUN_OUTPUT_DIR=/tmp/aiweek-test node main.ts
-```
+`main.ts` writes that line — 130 characters, no trailing newline — to `$MAKEFUN_OUTPUT_DIR/entry.txt`. Node 22, standard library only, no network, no dependencies.
